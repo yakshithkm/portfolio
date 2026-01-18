@@ -9,7 +9,7 @@ function Navbar() {
   return (
     <header className="navbar">
       <div className="container nav-content">
-        <a className="brand" href="#top">Yakshith KM</a>
+        <a className="brand" href="#top">Yakshith K M</a>
         <nav aria-label="Main navigation">
           <ul className="nav-links">
             {navLinks.map((link) => (
